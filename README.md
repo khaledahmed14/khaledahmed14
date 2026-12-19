@@ -1,12 +1,16 @@
-# Hi, I'm Khaled Ahmed 👋
-### React Front-End & Full-Stack Developer · CCE Student @ Mansoura University
+<div align="center">
 
-Senior **Computer and Communication Engineering (CCE)** student at Mansoura University (expected May 2027), focused on building clean, responsive web interfaces with **React, TypeScript, and Tailwind CSS**, alongside full-stack integrations and AI evaluation work.
+# Khaled Ahmed
+### React Front-End & Full-Stack Developer
 
-- 🎓 **Track:** React Front-End & Full-Stack (DEPI) · Oracle AI Training
-- 🚀 **Flagship Project:** **PortfolioGenie** (Tech Lead — AI-assisted developer portfolio generator)
-- 💼 **Work:** Freelance Web Development (Upwork & Arabic marketplaces) & Remote AI Data Evaluation
-- 📍 **Location:** Egypt
+Building clean, responsive web interfaces with **React, TypeScript, and Tailwind CSS**, alongside full-stack integrations and AI evaluation work.
+
+</div>
+
+- **Track:** React Front-End & Full-Stack (DEPI) · Oracle AI Training
+- **Flagship Project:** **PortfolioGenie** (Tech Lead — AI-assisted developer portfolio generator)
+- **Work:** Freelance Web Development (Mostaql & marketplaces) & Remote AI Data Evaluation
+- **Location:** Egypt
 
 ---
 
@@ -30,7 +34,7 @@ Senior **Computer and Communication Engineering (CCE)** student at Mansoura Univ
 
 ## Connect
 
-- **Portfolio:** `https://YOUR-PORTFOLIO-URL`
-- **LinkedIn:** `https://www.linkedin.com/in/YOUR-HANDLE`
-- **Upwork:** `https://www.upwork.com/freelancers/YOUR-PROFILE`
-- **Email:** `mailto:YOUR-EMAIL@example.com`
+- **Portfolio:** https://khaledahmed14.github.io/khaledahmed-portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/khaledahmed-ee0514/
+- **Mostaql:** https://mostaql.com/u/Khaled_ahmed05
+- **Email:** mailto:khaledahmed0514@gmail.com
