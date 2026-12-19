@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,55:134e4a,100:0ea5e9&height=170&section=header&text=Khaled%20Ahmed&fontSize=42&fontColor=ffffff&desc=React%20Front-End%20%26%20Full-Stack%20Developer&descSize=17&descAlignY=72&animation=fadeIn" alt="Khaled Ahmed" width="100%" />
+  <img src="./assets/banner.svg" alt="Khaled Ahmed — React Front-End & Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  Building clean, responsive web interfaces with <strong>React, TypeScript, and Tailwind CSS</strong>, alongside full-stack integrations and AI evaluation work.
+  Front-end and full-stack web developer working with <strong>React, TypeScript, and Tailwind CSS</strong>, alongside API integrations and AI data evaluation.
 </p>
 
 ---
